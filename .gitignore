@@ -1,0 +1,17 @@
+node_modules
+.env
+
+# Build output
+dist/
+build/
+.next/
+out/
+
+# Prisma generated client
+/services/user-service/generated/
+
+# AI coding tool files
+.agents/
+.claude/
+.cursor/
+.devin/
